@@ -1,6 +1,6 @@
 # Public register lists
 
-Small CSV files taken from official registers in the UK, the US, France and Norway: who has just opened, been licensed, been sold or is about to run out. A program reads the registers each morning and commits what changed.
+Small CSV files taken from official registers in the UK, the US, France and Norway: who has just opened, been licensed, been sold or is about to run out. Updated daily.
 
 Start with [`france/business-sale-prices.csv`](france/business-sale-prices.csv). It gives the lower quartile, median and upper quartile price paid for French bakeries, pharmacies, restaurants, garages and other small businesses, by trade and department, from sale notices published since January 2024.
 
@@ -13,7 +13,7 @@ Start with [`france/business-sale-prices.csv`](france/business-sale-prices.csv).
 
 ## Latest entries
 
-Each file in `latest/` holds the newest 25 rows of one list. The pages show the same rows and explain the columns.
+Each file in `latest/` holds the newest 25 rows of one list.
 
 | List | Rows in the whole list | Source |
 |---|---:|---|
@@ -26,16 +26,19 @@ Each file in `latest/` holds the newest 25 rows of one list. The pages show the 
 | [French shops, restaurants and small businesses just sold, with prices](https://flintglade.com/registers/france-shops-restaurants-sold/) ([CSV](latest/france-shops-restaurants-sold.csv)) | 7,597 | BODACC (DILA) |
 | [New Norwegian companies by trade, in English](https://flintglade.com/registers/norway-new-companies/) ([CSV](latest/norway-new-companies.csv)) | 1,671 | Brønnøysund Register Centre |
 
-## Reading the files
+## Columns
 
-All files are UTF-8 CSV with a header row and ISO dates.
+Dates are ISO. Where a register prints no date for an entry, the date is the day it first appeared.
 
-- **Register dates and reading dates.** Some registers print the date of an entry (France, Norway, UK charities, US mines). Others publish only today's list. For those, the date is the day an entry first appeared in our reading.
-- **French trades** are worked out from the wording of the notice, so a few are wrong. Notices with no price, or a price under €1,000, are not counted in the price table. Two notices for one sale are counted once.
-- **People.** Sole traders and partnerships are left out of the UK operator lists. Private buyers and sellers in France appear as "(private individual)". Charity trustees, phone numbers and private email addresses are left out.
+| Column in `business-sale-prices.csv` | Meaning |
+|---|---|
+| `department` | French department, or `All of France` |
+| `trade`, `trade_fr` | Trade in English and French |
+| `sales` | Number of priced sale notices |
+| `lower_quartile_eur`, `median_eur`, `upper_quartile_eur` | A quarter, half and three quarters of sales were below this price |
 
 ## Licences
 
-The data belongs to its publishers and keeps their terms: [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) for the UK, US public domain, [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) for France and [NLOD 2.0](https://data.norge.no/nlod/en/2.0) for Norway. Contains public sector information licensed under the Open Government Licence v3.0. Flintglade is not connected with any of the publishers.
+The data belongs to its publishers and keeps their terms: [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) for the UK, US public domain, [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) for France and [NLOD 2.0](https://data.norge.no/nlod/en/2.0) for Norway. Contains public sector information licensed under the Open Government Licence v3.0.
 
-To have an entry left out, write to support@flintglade.com.
+To have an entry removed, write to support@flintglade.com.
