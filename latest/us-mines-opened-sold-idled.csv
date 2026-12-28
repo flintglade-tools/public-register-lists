@@ -1,0 +1,26 @@
+date,change,name,product,type,operator,controller,state,county,nearest_town,employees,mine_id,lat,lon
+2026-12-24,idled,TJ Putman Enterprises,Construction Sand and Gravel,Surface,TJ Putman Enterprises,Tyler Putman,NY,Fulton,Gloversville,0,3003697,43.058889,-74.235833
+2026-12-23,became intermittently active,Lamar Quarry,"Crushed, Broken Sandstone",Surface,"Duffield Aggregate, LLC",Luke B Duffield,AR,Johnson,Lamar,2,0302105,35.456,-93.3668
+2026-12-23,abandoned,N.A.A.M. No. 21,Coal (Bituminous),Surface,"North American Auger Mining, Inc.",D Kent Glover,KY,Daviess,"Philpot, KY",0,1519555,37.410556,-86.960833
+2026-12-23,idled,Hard Rock Plant #1,"Crushed, Broken Stone NEC",Surface,"Ondrick Portable Crushing & Paving, LLC",Theodore W Ondrick; Adam J Ondrick,MA,Hampden,Chicopee,0,1901121,42.842222,-72.351944
+2026-12-22,idled,St Pierre Inc,Construction Sand and Gravel,Surface,St Pierre Inc,Charles W St Pierre; Albert A St Pierre; Jeremy St Pierre,NH,Sullivan,Charlestown,6,2700067,43.304167,-72.392222
+2026-12-22,idled,Town of Beekmantown Gravel Pit,Construction Sand and Gravel,Surface,Beekmantown Highway Department,Town Of Beekmantown - NY,NY,Clinton,Beekmantown,0,3002310,44.750556,-73.579444
+2026-12-22,became intermittently active,Coshocton Plant,Construction Sand and Gravel,Surface,Shelly Materials Inc,CRH PLC,OH,Coshocton,Coshocton,3,3301408,40.304444,-81.9125
+2026-12-22,new mine registered,AU Dredge & Sluice Alaska,,Surface,AU Dredge & Sluice Alaska,,AK,Kenai Peninsula,Hope,,5002130,,
+2026-12-22,idled,GBI #13 - K0 243 Metso LT 120,Construction Sand and Gravel,Surface,Goodfellow Bros. LLC,Goodfellow Brothers LLC,HI,Maui,Lahaina,0,5100271,19.884167,-155.796667
+2026-12-21,new mine registered,Cascade Mountain Quarry,,Surface,"WB Materials, LLC",,AR,White,El Paso,,0302109,,
+2026-12-21,became active,Trommel Plant,"Crushed, Broken Limestone NEC",Surface,Capital Materials,Michael K Farmer; Elliott (Bud) E Farmer,MO,Camden,Linn Creek,3,2302530,38.236111,-92.628889
+2026-12-21,idled,Mosby Quarry,"Crushed, Broken Limestone NEC",Underground,"Capital Materials, LLC",,MO,Clay,Excelsior Springs,0,2302625,39.331667,-94.291667
+2026-12-21,idled,21 Mining,Construction Sand and Gravel,Surface,21 Construction Inc,Troy J Perry,MT,Roosevelt,Culbertson,3,2402722,48.103056,-104.384444
+2026-12-21,became active,Gold Rock,Gold Ore,Surface,GRP Gold Rock LLC,Mining Americas Inc,NV,White Pine,Eureka,50,2602090,39.178611,-115.660833
+2026-12-21,became active,Thacker Pass,Lithium Minerals,Surface,Lithium Nevada Corp.,Lithium Americas Corp,NV,Humboldt,Orovada,32,2602762,41.6825,-117.951389
+2026-12-21,idled,Plant # 2,Construction Sand and Gravel,Surface,Fuzzy Brothers LLC,Benjamin Northcott; Daniel Northcott,NH,Hillsborough,Bennington,2,2700490,43.005833,-71.901667
+2026-12-21,became active,Bath,Construction Sand and Gravel,Surface,Heidelberg Materials Northeast-NY LLC,Heidelberg Materials AG,NY,Steuben,Bath,2,3000974,42.352778,-77.330833
+2026-12-21,new mine registered,Sands Creek,,,Coyago Stone Supply LLC,,NY,Delaware,Hancock,,3004205,,
+2026-12-21,idled,Gunnison Valley Mine,Dimension Limestone,Surface,Mountain Valley Stone Inc,Robert J Hicken; Paul R Ballif,UT,Sanpete,Gunnison,2,4202260,39.184444,-111.766944
+2026-12-21,new mine registered,Golddigger,,,William Hand,,AK,Kenai Peninsula,Hope,,5002129,,
+2026-12-21,new mine registered,Red Dog Mine Expansion,,,Teck Alaska Inc.,,AK,Northwest Arctic,Kotzebue,,5002131,,
+2026-12-20,idled,Fawcett Pit,Construction Sand and Gravel,Surface,Sidney Red-E-Mix Inc,Gail Peterson,MT,Richland,Sidney,8,2401130,47.710556,-104.144444
+2026-12-20,idled,Portable Crusher,Construction Sand and Gravel,Surface,Sidney Red-E-Mix,Gail Peterson,MT,Richland,Sidney,3,2402621,47.682222,-104.158333
+2026-12-19,became intermittently active,Plant 4,"Sand, Industrial NEC",Surface,Onyx Crushing AZ LLC,Terry Lynn Clark Schoonover; Kevin George Schoonover,AZ,Cochise,Bowie,5,0203522,32.757778,-114.040833
+2026-12-18,idled,Quarry No 1-Woodbury,"Crushed, Broken Traprock",Surface,O & G Industries Inc,O & G Industries Inc,CT,Litchfield,Woodbury,0,0600017,41.539167,-73.194444
