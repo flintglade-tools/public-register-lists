@@ -1,27 +1,27 @@
 department,trade,trade_fr,sales,lower_quartile_eur,median_eur,upper_quartile_eur
-All of France,restaurant,Restaurant,17274,57000,120000,240000
-All of France,fast food,Restauration rapide,8339,40000,85000,180000
-All of France,bakery,Boulangerie-pâtisserie,6013,60000,145000,290000
-All of France,garage or car trade,Garage automobile,5955,60000,120000,230000
+All of France,restaurant,Restaurant,17272,57000,120000,240000
+All of France,fast food,Restauration rapide,8342,40000,85000,180000
+All of France,bakery,Boulangerie-pâtisserie,6016,60000,145000,290000
+All of France,garage or car trade,Garage automobile,5958,60000,120000,230000
 All of France,hair or beauty salon,Salon de coiffure ou institut de beauté,5428,23000,43000,80000
-All of France,bar or tobacconist,"Bar, café ou tabac",5304,70000,180000,380000
-All of France,food shop,Épicerie et commerce alimentaire,4893,40000,90000,217600
+All of France,bar or tobacconist,"Bar, café ou tabac",5302,70000,180000,380000
+All of France,food shop,Épicerie et commerce alimentaire,4892,40000,90000,218056
 All of France,pizzeria,Pizzeria,3647,40000,75000,160000
-All of France,building trade,Entreprise du bâtiment,3411,45000,94600,200000
-All of France,clothing or shoes,Boutique de vêtements ou de chaussures,2658,35000,70000,150000
+All of France,building trade,Entreprise du bâtiment,3413,45000,94600,200000
+All of France,clothing or shoes,Boutique de vêtements ou de chaussures,2659,35000,70000,150000
 All of France,pharmacy,Pharmacie,2456,390000,950000,1700000
 All of France,butcher,Boucherie-charcuterie,2146,57000,105000,190000
-All of France,hotel,Hôtel,2072,100000,230000,460000
-All of France,property agency,Agence immobilière,1396,50000,100000,200000
+All of France,hotel,Hôtel,2073,100000,230000,460000
+All of France,property agency,Agence immobilière,1397,50000,100000,200000
 All of France,dry cleaner or laundry,Pressing ou laverie,1130,31625,55000,100000
 All of France,taxi or transport,Taxi ou transport,1073,80000,150000,300000
-All of France,florist,Fleuriste,1019,40000,72000,146750
+All of France,florist,Fleuriste,1020,40000,71500,146625
 All of France,optician,Opticien,760,95000,180375,320000
 All of France,sports or fitness,Salle de sport,602,50000,103620,200000
 All of France,campsite,Camping,512,100000,220000,400000
 All of France,gardens or landscaping,Paysagiste,488,48802,100000,200000
-All of France,jewellery,Bijouterie,455,40000,80000,154000
-All of France,supermarket,Supermarché,412,250000,500000,1201250
+All of France,jewellery,Bijouterie,454,40000,80000,152750
+All of France,supermarket,Supermarché,411,250000,500000,1202500
 All of France,insurance broker,Cabinet de courtage d'assurance,397,60000,160000,350000
 All of France,cleaning company,Entreprise de nettoyage,305,45600,90000,200000
 All of France,driving school,Auto-école,291,20980,40000,80000
@@ -88,7 +88,7 @@ Alpes-Maritimes,clothing or shoes,Boutique de vêtements ou de chaussures,69,350
 Alpes-Maritimes,driving school,Auto-école,7,31250,32500,57500
 Alpes-Maritimes,dry cleaner or laundry,Pressing ou laverie,31,50000,80000,122500
 Alpes-Maritimes,fast food,Restauration rapide,321,55000,102000,220000
-Alpes-Maritimes,florist,Fleuriste,22,50250,130000,290000
+Alpes-Maritimes,florist,Fleuriste,23,43500,120000,280000
 Alpes-Maritimes,food shop,Épicerie et commerce alimentaire,125,50000,100000,320000
 Alpes-Maritimes,garage or car trade,Garage automobile,126,80000,145000,208809
 Alpes-Maritimes,gardens or landscaping,Paysagiste,19,60107,140000,190000
@@ -104,7 +104,7 @@ Alpes-Maritimes,property agency,Agence immobilière,61,50000,150000,280000
 Alpes-Maritimes,restaurant,Restaurant,456,80000,160000,315000
 Alpes-Maritimes,sports or fitness,Salle de sport,13,55000,100000,152000
 Alpes-Maritimes,supermarket,Supermarché,17,620000,1450000,2459491
-Alpes-Maritimes,taxi or transport,Taxi ou transport,34,187250,240000,387500
+Alpes-Maritimes,taxi or transport,Taxi ou transport,33,200000,240000,390000
 Alpes-de-Haute-Provence,bakery,Boulangerie-pâtisserie,31,55000,110000,197000
 Alpes-de-Haute-Provence,bar or tobacconist,"Bar, café ou tabac",15,54782,130000,208500
 Alpes-de-Haute-Provence,building trade,Entreprise du bâtiment,19,115000,291000,338750
@@ -196,7 +196,7 @@ Aude,clothing or shoes,Boutique de vêtements ou de chaussures,16,14800,67500,18
 Aude,dry cleaner or laundry,Pressing ou laverie,6,40000,67500,98750
 Aude,fast food,Restauration rapide,85,40000,71500,175000
 Aude,florist,Fleuriste,12,22750,52504,83750
-Aude,food shop,Épicerie et commerce alimentaire,45,40000,70000,145000
+Aude,food shop,Épicerie et commerce alimentaire,46,40750,70000,145000
 Aude,garage or car trade,Garage automobile,61,55000,110000,203489
 Aude,hair or beauty salon,Salon de coiffure ou institut de beauté,27,19487,25000,65000
 Aude,hotel,Hôtel,26,107500,200000,357500
@@ -217,11 +217,11 @@ Aveyron,florist,Fleuriste,10,67124,82500,186750
 Aveyron,food shop,Épicerie et commerce alimentaire,23,37456,50000,110000
 Aveyron,garage or car trade,Garage automobile,56,51500,97500,172500
 Aveyron,hair or beauty salon,Salon de coiffure ou institut de beauté,7,38000,65000,120000
-Aveyron,hotel,Hôtel,24,88000,160000,315000
+Aveyron,hotel,Hôtel,25,82000,160000,270000
 Aveyron,jewellery,Bijouterie,8,23000,26500,37500
 Aveyron,pharmacy,Pharmacie,23,313500,542500,1025000
 Aveyron,pizzeria,Pizzeria,26,30750,51000,98558
-Aveyron,restaurant,Restaurant,62,30000,54000,148750
+Aveyron,restaurant,Restaurant,61,30000,50000,150000
 Aveyron,sports or fitness,Salle de sport,6,78750,125000,145000
 Aveyron,taxi or transport,Taxi ou transport,8,217500,310000,495714
 Bas-Rhin,bakery,Boulangerie-pâtisserie,77,80000,130000,247000
@@ -258,7 +258,7 @@ Bouches-du-Rhône,driving school,Auto-école,13,15000,42480,90000
 Bouches-du-Rhône,dry cleaner or laundry,Pressing ou laverie,41,35000,61000,102000
 Bouches-du-Rhône,fast food,Restauration rapide,336,45000,90000,186250
 Bouches-du-Rhône,florist,Fleuriste,41,60500,100000,160000
-Bouches-du-Rhône,food shop,Épicerie et commerce alimentaire,199,35000,100000,250000
+Bouches-du-Rhône,food shop,Épicerie et commerce alimentaire,198,35000,102500,250000
 Bouches-du-Rhône,garage or car trade,Garage automobile,223,55576,130000,240000
 Bouches-du-Rhône,gardens or landscaping,Paysagiste,12,44200,72500,129375
 Bouches-du-Rhône,hair or beauty salon,Salon de coiffure ou institut de beauté,199,24000,40000,80000
@@ -270,7 +270,7 @@ Bouches-du-Rhône,petrol station,Station-service,24,181088,298681,1387305
 Bouches-du-Rhône,pharmacy,Pharmacie,102,446250,850000,1540000
 Bouches-du-Rhône,pizzeria,Pizzeria,226,38250,71500,150000
 Bouches-du-Rhône,property agency,Agence immobilière,55,84500,171747,265000
-Bouches-du-Rhône,restaurant,Restaurant,689,63000,130000,250000
+Bouches-du-Rhône,restaurant,Restaurant,690,63000,130000,250000
 Bouches-du-Rhône,sports or fitness,Salle de sport,29,55000,125000,180000
 Bouches-du-Rhône,supermarket,Supermarché,21,232000,580000,1025000
 Bouches-du-Rhône,taxi or transport,Taxi ou transport,39,112500,198591,450000
@@ -363,19 +363,19 @@ Cher,pizzeria,Pizzeria,8,10750,31000,50000
 Cher,restaurant,Restaurant,51,40000,75000,125000
 Cher,taxi or transport,Taxi ou transport,6,48251,88420,109210
 Corrèze,bakery,Boulangerie-pâtisserie,20,33000,91250,185000
-Corrèze,bar or tobacconist,"Bar, café ou tabac",25,70000,136400,280000
+Corrèze,bar or tobacconist,"Bar, café ou tabac",24,70000,118200,280000
 Corrèze,building trade,Entreprise du bâtiment,22,71750,100000,229803
 Corrèze,butcher,Boucherie-charcuterie,9,40000,65000,210000
 Corrèze,campsite,Camping,8,73838,127500,248750
 Corrèze,clothing or shoes,Boutique de vêtements ou de chaussures,14,31250,50000,59375
-Corrèze,fast food,Restauration rapide,25,30000,50000,98500
+Corrèze,fast food,Restauration rapide,26,30000,50261,103375
 Corrèze,food shop,Épicerie et commerce alimentaire,21,40000,50000,75000
 Corrèze,garage or car trade,Garage automobile,35,57500,100000,192500
 Corrèze,hair or beauty salon,Salon de coiffure ou institut de beauté,23,12250,25000,42500
 Corrèze,hotel,Hôtel,19,70000,90000,175000
 Corrèze,pharmacy,Pharmacie,8,341250,475000,632500
 Corrèze,pizzeria,Pizzeria,13,35000,70000,100000
-Corrèze,property agency,Agence immobilière,6,76250,111912,163456
+Corrèze,property agency,Agence immobilière,7,87500,113823,190000
 Corrèze,restaurant,Restaurant,56,30000,97000,190000
 Corrèze,sports or fitness,Salle de sport,5,50000,75000,140000
 Corrèze,taxi or transport,Taxi ou transport,6,112875,225000,292500
@@ -472,11 +472,11 @@ Dordogne,food shop,Épicerie et commerce alimentaire,32,23750,67000,192500
 Dordogne,garage or car trade,Garage automobile,51,69823,100000,155000
 Dordogne,hair or beauty salon,Salon de coiffure ou institut de beauté,21,20000,45000,55000
 Dordogne,hotel,Hôtel,27,90000,200000,285000
-Dordogne,jewellery,Bijouterie,8,45000,82500,190000
+Dordogne,jewellery,Bijouterie,7,40000,55000,150000
 Dordogne,optician,Opticien,6,135250,220500,327500
 Dordogne,pharmacy,Pharmacie,17,550000,915000,2000000
 Dordogne,pizzeria,Pizzeria,35,47000,67500,155900
-Dordogne,restaurant,Restaurant,135,48600,80000,130000
+Dordogne,restaurant,Restaurant,136,48900,80000,130000
 Dordogne,sports or fitness,Salle de sport,5,25000,170000,190000
 Dordogne,supermarket,Supermarché,5,413100,499333,594000
 Dordogne,taxi or transport,Taxi ou transport,10,118750,145000,157500
@@ -648,10 +648,10 @@ Gironde,campsite,Camping,6,52500,70000,117500
 Gironde,cleaning company,Entreprise de nettoyage,13,45000,90000,260000
 Gironde,clothing or shoes,Boutique de vêtements ou de chaussures,67,27500,61684,120000
 Gironde,dry cleaner or laundry,Pressing ou laverie,29,38000,45000,80000
-Gironde,fast food,Restauration rapide,235,40000,90000,195750
+Gironde,fast food,Restauration rapide,236,40000,90000,195375
 Gironde,florist,Fleuriste,25,70000,125000,300000
 Gironde,food shop,Épicerie et commerce alimentaire,133,43000,90000,226500
-Gironde,garage or car trade,Garage automobile,123,72500,150000,300000
+Gironde,garage or car trade,Garage automobile,124,73750,152500,308750
 Gironde,gardens or landscaping,Paysagiste,17,50000,70000,109300
 Gironde,hair or beauty salon,Salon de coiffure ou institut de beauté,137,24500,55000,100000
 Gironde,hotel,Hôtel,32,78750,188500,550000
@@ -662,9 +662,9 @@ Gironde,petrol station,Station-service,11,58750,200000,762925
 Gironde,pharmacy,Pharmacie,54,400000,1130000,1675000
 Gironde,pizzeria,Pizzeria,93,43900,65000,157000
 Gironde,property agency,Agence immobilière,55,57500,105000,202033
-Gironde,restaurant,Restaurant,462,58000,109100,210000
+Gironde,restaurant,Restaurant,461,58000,110000,210000
 Gironde,sports or fitness,Salle de sport,17,55000,126000,300000
-Gironde,supermarket,Supermarché,19,349000,500000,1790259
+Gironde,supermarket,Supermarché,18,332000,490000,1835389
 Gironde,taxi or transport,Taxi ou transport,26,85000,210000,371250
 Guadeloupe,bakery,Boulangerie-pâtisserie,8,142636,150000,233750
 Guadeloupe,building trade,Entreprise du bâtiment,7,165000,350000,441000
@@ -792,17 +792,17 @@ Haute-Savoie,restaurant,Restaurant,322,80750,157000,280000
 Haute-Savoie,sports or fitness,Salle de sport,30,70000,101620,237500
 Haute-Savoie,supermarket,Supermarché,6,455000,660000,3447638
 Haute-Savoie,taxi or transport,Taxi ou transport,14,80000,156000,279000
-Haute-Saône,bakery,Boulangerie-pâtisserie,13,37000,100000,340000
-Haute-Saône,bar or tobacconist,"Bar, café ou tabac",13,40500,82581,125000
+Haute-Saône,bakery,Boulangerie-pâtisserie,14,37750,100000,287500
+Haute-Saône,bar or tobacconist,"Bar, café ou tabac",12,40375,81291,156250
 Haute-Saône,building trade,Entreprise du bâtiment,16,115000,144000,225000
-Haute-Saône,fast food,Restauration rapide,14,20000,26500,48750
+Haute-Saône,fast food,Restauration rapide,16,20000,26500,46250
 Haute-Saône,florist,Fleuriste,6,45375,78250,87500
 Haute-Saône,food shop,Épicerie et commerce alimentaire,14,81250,375000,746580
 Haute-Saône,garage or car trade,Garage automobile,19,100000,130177,225000
 Haute-Saône,hair or beauty salon,Salon de coiffure ou institut de beauté,10,22125,42500,92500
 Haute-Saône,pharmacy,Pharmacie,6,511250,1147500,2312500
 Haute-Saône,pizzeria,Pizzeria,5,22000,25000,33000
-Haute-Saône,restaurant,Restaurant,23,30380,60000,95000
+Haute-Saône,restaurant,Restaurant,21,40000,60000,100000
 Haute-Vienne,bakery,Boulangerie-pâtisserie,22,40000,158750,371250
 Haute-Vienne,bar or tobacconist,"Bar, café ou tabac",23,72500,145000,250000
 Haute-Vienne,building trade,Entreprise du bâtiment,23,54000,85000,149750
@@ -898,7 +898,7 @@ Hérault,sports or fitness,Salle de sport,9,46000,74200,100000
 Hérault,taxi or transport,Taxi ou transport,19,129960,170000,317500
 Ille-et-Vilaine,bakery,Boulangerie-pâtisserie,96,70184,190500,291115
 Ille-et-Vilaine,bar or tobacconist,"Bar, café ou tabac",170,80250,180000,347500
-Ille-et-Vilaine,building trade,Entreprise du bâtiment,106,50000,90000,175000
+Ille-et-Vilaine,building trade,Entreprise du bâtiment,107,50000,90000,170000
 Ille-et-Vilaine,butcher,Boucherie-charcuterie,43,51950,85000,157500
 Ille-et-Vilaine,cleaning company,Entreprise de nettoyage,5,65603,108379,180000
 Ille-et-Vilaine,clothing or shoes,Boutique de vêtements ou de chaussures,76,40000,88000,142500
@@ -957,7 +957,7 @@ Indre-et-Loire,sports or fitness,Salle de sport,5,40000,56000,65000
 Indre-et-Loire,taxi or transport,Taxi ou transport,10,61000,95000,227500
 Isère,bakery,Boulangerie-pâtisserie,133,50000,120000,252000
 Isère,bar or tobacconist,"Bar, café ou tabac",98,65000,164000,350000
-Isère,building trade,Entreprise du bâtiment,70,33500,65000,129750
+Isère,building trade,Entreprise du bâtiment,69,33000,65000,130000
 Isère,butcher,Boucherie-charcuterie,45,60000,100000,162000
 Isère,campsite,Camping,10,160000,385000,440000
 Isère,cleaning company,Entreprise de nettoyage,8,92500,120000,212500
@@ -967,7 +967,7 @@ Isère,dry cleaner or laundry,Pressing ou laverie,9,22000,26000,120000
 Isère,fast food,Restauration rapide,153,32000,82000,167500
 Isère,florist,Fleuriste,18,65500,77500,116000
 Isère,food shop,Épicerie et commerce alimentaire,93,30000,79500,200000
-Isère,garage or car trade,Garage automobile,118,67386,120000,207500
+Isère,garage or car trade,Garage automobile,119,68258,120000,205000
 Isère,hair or beauty salon,Salon de coiffure ou institut de beauté,107,25500,40000,75500
 Isère,hotel,Hôtel,33,140000,230000,450000
 Isère,optician,Opticien,12,119836,194000,331250
@@ -1078,7 +1078,7 @@ Loire-Atlantique,dry cleaner or laundry,Pressing ou laverie,20,57500,90000,12500
 Loire-Atlantique,fast food,Restauration rapide,189,50000,100000,170000
 Loire-Atlantique,florist,Fleuriste,26,52500,85000,138750
 Loire-Atlantique,food shop,Épicerie et commerce alimentaire,98,50750,90000,173625
-Loire-Atlantique,garage or car trade,Garage automobile,108,73750,155232,280000
+Loire-Atlantique,garage or car trade,Garage automobile,109,70000,155140,280000
 Loire-Atlantique,gardens or landscaping,Paysagiste,23,52405,117760,189114
 Loire-Atlantique,hair or beauty salon,Salon de coiffure ou institut de beauté,133,30000,50000,88000
 Loire-Atlantique,hotel,Hôtel,28,95000,225000,312500
@@ -1395,7 +1395,7 @@ Paris,bar or tobacconist,"Bar, café ou tabac",158,162500,410000,700000
 Paris,building trade,Entreprise du bâtiment,45,50000,100000,180000
 Paris,butcher,Boucherie-charcuterie,95,100000,220000,400000
 Paris,cleaning company,Entreprise de nettoyage,5,143000,160736,300000
-Paris,clothing or shoes,Boutique de vêtements ou de chaussures,114,30000,70000,200000
+Paris,clothing or shoes,Boutique de vêtements ou de chaussures,115,30000,70000,200000
 Paris,driving school,Auto-école,10,15000,31500,47500
 Paris,dry cleaner or laundry,Pressing ou laverie,91,57500,90000,126000
 Paris,fast food,Restauration rapide,665,64970,130000,245000
@@ -1413,7 +1413,7 @@ Paris,property agency,Agence immobilière,83,55468,100000,202937
 Paris,restaurant,Restaurant,1780,110000,210000,390000
 Paris,sports or fitness,Salle de sport,18,33786,63000,177500
 Paris,supermarket,Supermarché,23,322300,500000,1050000
-Paris,taxi or transport,Taxi ou transport,10,23500,89000,162005
+Paris,taxi or transport,Taxi ou transport,11,24000,100000,147500
 Pas-de-Calais,bakery,Boulangerie-pâtisserie,99,57000,130000,200000
 Pas-de-Calais,bar or tobacconist,"Bar, café ou tabac",163,45000,105000,232500
 Pas-de-Calais,building trade,Entreprise du bâtiment,63,44888,104000,188962
@@ -1438,14 +1438,14 @@ Pas-de-Calais,property agency,Agence immobilière,9,55000,200000,408000
 Pas-de-Calais,restaurant,Restaurant,236,54250,92000,190000
 Pas-de-Calais,supermarket,Supermarché,5,440000,500000,830000
 Pas-de-Calais,taxi or transport,Taxi ou transport,29,75000,125000,150000
-Puy-de-Dôme,bakery,Boulangerie-pâtisserie,42,51250,100000,150000
+Puy-de-Dôme,bakery,Boulangerie-pâtisserie,43,45000,100000,150000
 Puy-de-Dôme,bar or tobacconist,"Bar, café ou tabac",72,36500,97500,296250
 Puy-de-Dôme,building trade,Entreprise du bâtiment,40,49500,124500,226270
 Puy-de-Dôme,butcher,Boucherie-charcuterie,18,56250,100000,142500
 Puy-de-Dôme,campsite,Camping,12,115000,162500,500000
 Puy-de-Dôme,clothing or shoes,Boutique de vêtements ou de chaussures,24,26238,49875,82769
 Puy-de-Dôme,dry cleaner or laundry,Pressing ou laverie,8,32500,45000,81250
-Puy-de-Dôme,fast food,Restauration rapide,93,30000,70000,150000
+Puy-de-Dôme,fast food,Restauration rapide,92,30000,72000,150000
 Puy-de-Dôme,florist,Fleuriste,21,58000,80000,165000
 Puy-de-Dôme,food shop,Épicerie et commerce alimentaire,57,50000,80000,150000
 Puy-de-Dôme,garage or car trade,Garage automobile,72,81500,150000,260000
@@ -1734,7 +1734,7 @@ Territoire de Belfort,restaurant,Restaurant,52,35000,66000,142500
 Territoire de Belfort,taxi or transport,Taxi ou transport,5,70000,170000,282960
 Val-d'Oise,bakery,Boulangerie-pâtisserie,86,83125,200000,400000
 Val-d'Oise,bar or tobacconist,"Bar, café ou tabac",62,213750,400000,715000
-Val-d'Oise,building trade,Entreprise du bâtiment,19,42500,83000,169131
+Val-d'Oise,building trade,Entreprise du bâtiment,20,38350,82130,167066
 Val-d'Oise,butcher,Boucherie-charcuterie,32,116750,152500,205000
 Val-d'Oise,clothing or shoes,Boutique de vêtements ou de chaussures,10,18750,75000,104807
 Val-d'Oise,driving school,Auto-école,16,18750,27500,62500
@@ -1754,7 +1754,7 @@ Val-d'Oise,sports or fitness,Salle de sport,8,82500,150000,238750
 Val-d'Oise,supermarket,Supermarché,7,535000,940000,1993151
 Val-de-Marne,bakery,Boulangerie-pâtisserie,82,100000,205000,407500
 Val-de-Marne,bar or tobacconist,"Bar, café ou tabac",45,250000,500000,750000
-Val-de-Marne,building trade,Entreprise du bâtiment,24,59775,113472,176250
+Val-de-Marne,building trade,Entreprise du bâtiment,25,54000,106945,170000
 Val-de-Marne,butcher,Boucherie-charcuterie,41,52000,112000,290000
 Val-de-Marne,cleaning company,Entreprise de nettoyage,6,191750,333500,387500
 Val-de-Marne,clothing or shoes,Boutique de vêtements ou de chaussures,15,45000,110000,150000
@@ -1774,7 +1774,7 @@ Val-de-Marne,property agency,Agence immobilière,22,81250,132500,200000
 Val-de-Marne,restaurant,Restaurant,255,80000,156000,267500
 Val-de-Marne,supermarket,Supermarché,10,427500,575000,950000
 Val-de-Marne,taxi or transport,Taxi ou transport,11,45716,140000,176500
-Var,bakery,Boulangerie-pâtisserie,150,80000,175000,350000
+Var,bakery,Boulangerie-pâtisserie,151,80000,170000,350000
 Var,bar or tobacconist,"Bar, café ou tabac",115,120000,270000,600000
 Var,building trade,Entreprise du bâtiment,68,50000,100000,177500
 Var,butcher,Boucherie-charcuterie,48,76250,140000,281250
@@ -1785,7 +1785,7 @@ Var,driving school,Auto-école,7,10000,60000,120000
 Var,dry cleaner or laundry,Pressing ou laverie,34,30000,40000,78750
 Var,fast food,Restauration rapide,221,50000,100000,210000
 Var,florist,Fleuriste,29,50000,90000,175000
-Var,food shop,Épicerie et commerce alimentaire,139,50000,104750,265000
+Var,food shop,Épicerie et commerce alimentaire,138,51250,104875,265000
 Var,garage or car trade,Garage automobile,160,80000,150000,250000
 Var,gardens or landscaping,Paysagiste,9,60000,100000,127500
 Var,hair or beauty salon,Salon de coiffure ou institut de beauté,126,35000,55000,80000

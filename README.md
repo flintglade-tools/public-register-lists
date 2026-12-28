@@ -6,7 +6,7 @@ Start with [`france/business-sale-prices.csv`](france/business-sale-prices.csv).
 
 | Department | Trade | Sales | Lower quartile | Median | Upper quartile |
 |---|---|---:|---:|---:|---:|
-| All of France | bakery | 6,013 | €60,000 | €145,000 | €290,000 |
+| All of France | bakery | 6,016 | €60,000 | €145,000 | €290,000 |
 | All of France | pharmacy | 2,456 | €390,000 | €950,000 | €1,700,000 |
 | Paris | restaurant | 1,780 | €110,000 | €210,000 | €390,000 |
 | Finistère | restaurant | 276 | €60,000 | €117,500 | €236,250 |
