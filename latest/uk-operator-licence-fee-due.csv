@@ -1,18 +1,13 @@
 due,name,operator_type,kind,licence_type,vehicles_authorised,address,region,company_number,licence
-2026-12-31,Mark Thompson Transport Ltd,Limited Company,goods vehicle,Standard International,107,Stretton Distribution Centre The Acres Grappenhall Lane Appleton Warrington Grappenhall Lane WA4 4QT,North West of England,06834574,OC1107693
 2026-12-31,Romac Logistics Ltd,Limited Company,goods vehicle,Standard National,60,Urmston 84-90 Higher Road Manchester M41 9AP,Scotland,11411783,OM2050989
-2026-12-31,LDA Transport Limited,Limited Company,goods vehicle,Standard National,50,The Riverside Business Centre LDA Transport Ltd Fort Road Tilbury Fort Road RM18 7nd,East of England,11309148,OF2048044
 2026-12-31,G.A.E. Smith (Holdings) Limited,Limited Company,goods vehicle,Standard National,35,"Warren Ind Park Casepak, Feldspar Close Enderby Leicester Enderby LE19 4SD",East of England,01075198,OF1107740
 2026-12-31,Tyrefix Plant Tyres (UK) Limited,Limited Company,goods vehicle,Restricted,19,Brookside Industrial Estate SPRING ROAD IBSTOCK LE67 6LR,East of England,04075419,OF2049257
 2026-12-31,MJ Refrigeration Transport (North) Ltd,Limited Company,goods vehicle,Standard National,15,Holyhead Road Treetops Nesscliffe Shrewsbury Nesscliffe SY4 1AY,Wales,13637092,OG2049513
-2026-12-31,Amberdeal Limited,Limited Company,goods vehicle,Restricted,12,Pimhole Business Park Unit 6 Pimhole Road Bury Pimhole Road BL9 7ET,North West of England,02034774,OC0259303
 2026-12-31,Trafalgar Transport Ltd,Limited Company,goods vehicle,Standard National,12,Goffs Oak 339 Goffs Lane Waltham Cross EN7 5QH,East of England,07284787,OF1106078
 2026-12-31,Ruston Eggs Limited,Limited Company,goods vehicle,Standard National,10,Ruston Pava Main Street Driffield YO25 4DG,North East of England,03572221,OB2051556
 2026-12-31,Lewis Battersby Construction & Groundworks Ltd,Limited Company,goods vehicle,Restricted,10,AMY Johnson Way Unit 1B Blackpool FY4 2RP,North West of England,06609671,OC1107323
-2026-12-31,S Jandu Transport Limited,Limited Company,goods vehicle,Standard National,10,18 Griffin Road Birmingham B23 7EE,West Midlands,08690597,OD1146777
 2026-12-31,Elstree Light & Power Ltd,Limited Company,goods vehicle,Restricted,10,Cardington Airfield Hangar 2 Shortstown Bedford Shortstown MK42 0TF,East of England,01389687,OF0210729
 2026-12-31,C. P. Allen & Son Transport Limited,Limited Company,goods vehicle,Standard National,10,The Common The Orchards Upwell Wisbech Upwell PE14 9AW,East of England,10239352,OF2000115
-2026-12-31,GCN Tipper Hire Ltd,Limited Company,goods vehicle,Standard National,10,Ordnance Road Yard 4 The Magazine Stores Weedon Bec Northampton Weedon Bec NN7 4NJ,East of England,13370822,OF2049180
 2026-12-31,Brett Aggregates Limited,Limited Company,goods vehicle,Standard National,10,Bysing Wood Road Brett House Faversham ME13 7UD,West of England,00316788,OH2049144
 2026-12-31,J Bell & Son Farming Limited,Limited Company,goods vehicle,Restricted,10,Shipton Moyne Remo Farm Tetbury GL8 8PJ,West of England,07863292,OH2050050
 2026-12-31,Matsons Ltd,Limited Company,goods vehicle,Restricted,9,39 Gwendolen Road Leicester LE5 5FL,East of England,05839452,OF1064747
@@ -24,3 +19,8 @@ due,name,operator_type,kind,licence_type,vehicles_authorised,address,region,comp
 2026-12-31,Race Specialised Transport Ltd,Limited Company,goods vehicle,Standard International,6,29 Welbeck Street First Floor London W1G 8DA,East of England,08061277,OF2000461
 2026-12-31,J & J Howe Removals Ltd,Limited Company,goods vehicle,Standard National,6,30 Reform Street Blairgowrie PH10 6BD,Scotland,SC253864,OM1065764
 2026-12-31,Kenyons (Blackpool) Ltd,Limited Company,goods vehicle,Restricted,5,"Bacup Road Myrtle Grove Mill, Waterfoot, Rossendale Waterfoot, Rossendale BB4 7JJ",North West of England,00647751,OC0239228
+2026-12-31,Parker Farms (Bassingbourn) Ltd,Limited Company,goods vehicle,Standard National,5,Grange Road Grange Farm Duxford Cambridge Duxford CB22 4WF,East of England,02539445,OF0214800
+2026-12-31,Pete Norris Limited,Limited Company,goods vehicle,Standard National,5,Staunton in the Vale Staunton Industrial Newark Notts Newark NG13 9QB,East of England,05093861,OF1065294
+2026-12-31,Power Engineering Limited,Limited Company,goods vehicle,Restricted,5,Second Drove Ash Tree Works Fengate Peterborough Fengate PE1 5XA,East of England,05317659,OF2000254
+2026-12-31,Boud Minerals Limited,Limited Company,goods vehicle,Restricted,5,West Bank Boud Minerals Sutton Bridge Spalding Sutton Bridge PE12 9UR,East of England,01936377,OF2051409
+2026-12-31,Peninsula Fuels Ltd,Limited Company,goods vehicle,Restricted,5,Unit 7 United Downs Industrial Estate Peninsula Fuels Ltd Phase 1 St Day Redruth Phase 1 TR16 5HY,West of England,11045607,OH2043435
