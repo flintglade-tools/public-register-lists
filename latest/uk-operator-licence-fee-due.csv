@@ -1,10 +1,8 @@
 due,name,operator_type,kind,licence_type,vehicles_authorised,address,region,company_number,licence
-2026-12-31,Romac Logistics Ltd,Limited Company,goods vehicle,Standard National,60,Urmston 84-90 Higher Road Manchester M41 9AP,Scotland,11411783,OM2050989
 2026-12-31,G.A.E. Smith (Holdings) Limited,Limited Company,goods vehicle,Standard National,35,"Warren Ind Park Casepak, Feldspar Close Enderby Leicester Enderby LE19 4SD",East of England,01075198,OF1107740
 2026-12-31,Tyrefix Plant Tyres (UK) Limited,Limited Company,goods vehicle,Restricted,19,Brookside Industrial Estate SPRING ROAD IBSTOCK LE67 6LR,East of England,04075419,OF2049257
 2026-12-31,MJ Refrigeration Transport (North) Ltd,Limited Company,goods vehicle,Standard National,15,Holyhead Road Treetops Nesscliffe Shrewsbury Nesscliffe SY4 1AY,Wales,13637092,OG2049513
 2026-12-31,Trafalgar Transport Ltd,Limited Company,goods vehicle,Standard National,12,Goffs Oak 339 Goffs Lane Waltham Cross EN7 5QH,East of England,07284787,OF1106078
-2026-12-31,Ruston Eggs Limited,Limited Company,goods vehicle,Standard National,10,Ruston Pava Main Street Driffield YO25 4DG,North East of England,03572221,OB2051556
 2026-12-31,Lewis Battersby Construction & Groundworks Ltd,Limited Company,goods vehicle,Restricted,10,AMY Johnson Way Unit 1B Blackpool FY4 2RP,North West of England,06609671,OC1107323
 2026-12-31,Elstree Light & Power Ltd,Limited Company,goods vehicle,Restricted,10,Cardington Airfield Hangar 2 Shortstown Bedford Shortstown MK42 0TF,East of England,01389687,OF0210729
 2026-12-31,C. P. Allen & Son Transport Limited,Limited Company,goods vehicle,Standard National,10,The Common The Orchards Upwell Wisbech Upwell PE14 9AW,East of England,10239352,OF2000115
@@ -13,14 +11,16 @@ due,name,operator_type,kind,licence_type,vehicles_authorised,address,region,comp
 2026-12-31,Matsons Ltd,Limited Company,goods vehicle,Restricted,9,39 Gwendolen Road Leicester LE5 5FL,East of England,05839452,OF1064747
 2026-12-31,S J R Contractors Ltd,Limited Company,goods vehicle,Standard National,8,Station Road Station House Scredington Sleaford Scredington NG34 0AA,East of England,05988335,OF1065955
 2026-12-31,D K W COX & Co Ltd,Limited Company,goods vehicle,Standard International,8,Drewsteignton Preston Farm Exeter EX6 6PR,West of England,01070149,OH0000694
-2026-12-31,Osborne Refrigerators Ltd,Limited Company,goods vehicle,Standard National,8,148 Rose Green Road Bognor Regis PO21 3EG,London and the South East of England,00685143,OK0168901
 2026-12-31,GT Film Transport Ltd,Limited Company,goods vehicle,Standard International,8,Eclipse Park Globe House Sittingbourne Road Maidstone Sittingbourne Road ME14 3EN,London and the South East of England,13539346,OK2048992
-2026-12-31,David Harrison & Sons Ltd,Limited Company,goods vehicle,Standard National,6,Hillhouse Lane Canal Mills Huddersfield HD1 1ED,North East of England,01287828,OB0224008
 2026-12-31,Race Specialised Transport Ltd,Limited Company,goods vehicle,Standard International,6,29 Welbeck Street First Floor London W1G 8DA,East of England,08061277,OF2000461
-2026-12-31,J & J Howe Removals Ltd,Limited Company,goods vehicle,Standard National,6,30 Reform Street Blairgowrie PH10 6BD,Scotland,SC253864,OM1065764
 2026-12-31,Kenyons (Blackpool) Ltd,Limited Company,goods vehicle,Restricted,5,"Bacup Road Myrtle Grove Mill, Waterfoot, Rossendale Waterfoot, Rossendale BB4 7JJ",North West of England,00647751,OC0239228
 2026-12-31,Parker Farms (Bassingbourn) Ltd,Limited Company,goods vehicle,Standard National,5,Grange Road Grange Farm Duxford Cambridge Duxford CB22 4WF,East of England,02539445,OF0214800
 2026-12-31,Pete Norris Limited,Limited Company,goods vehicle,Standard National,5,Staunton in the Vale Staunton Industrial Newark Notts Newark NG13 9QB,East of England,05093861,OF1065294
 2026-12-31,Power Engineering Limited,Limited Company,goods vehicle,Restricted,5,Second Drove Ash Tree Works Fengate Peterborough Fengate PE1 5XA,East of England,05317659,OF2000254
 2026-12-31,Boud Minerals Limited,Limited Company,goods vehicle,Restricted,5,West Bank Boud Minerals Sutton Bridge Spalding Sutton Bridge PE12 9UR,East of England,01936377,OF2051409
 2026-12-31,Peninsula Fuels Ltd,Limited Company,goods vehicle,Restricted,5,Unit 7 United Downs Industrial Estate Peninsula Fuels Ltd Phase 1 St Day Redruth Phase 1 TR16 5HY,West of England,11045607,OH2043435
+2026-12-31,Mcgovern Haulage Ltd,Limited Company,goods vehicle,Standard National,5,25 Colin Road London NW10 2EE,London and the South East of England,04266751,OK1000968
+2026-12-31,JKM Transport Solutions Ltd,Limited Company,goods vehicle,Standard National,5,6 The Maltings Linlithgow EH49 6DS,Scotland,SC707465,OM2048511
+2026-12-31,Ballachree Ltd,Limited Company,goods vehicle,Restricted,4,Canal Road Bradford BD2 1AU,North East of England,01360489,OB0223977
+2026-12-31,N.L. Ward & Sons Ltd,Limited Company,goods vehicle,Standard National,4,Gainsborough Road Bank House Girton Newark Girton NG23 7HX,North East of England,04496711,OB1064491
+2026-12-31,Caravan Recovery Services Limited,Limited Company,goods vehicle,Standard National,4,Little London Lane 4 Woodland View West Cowick Goole West Cowick DN14 9EQ,North East of England,10333153,OB2000513

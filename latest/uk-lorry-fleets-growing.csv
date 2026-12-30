@@ -1,4 +1,16 @@
 seen,name,vehicles_before,vehicles_now,kind,licence_type,address,region,company_number,licence
+2026-12-30,LANCASTER BUILDERS (KENT) LIMITED,12,16,goods vehicle,Standard National,Frith Road Kendrew Aldington Ashford Aldington TN25 7DQ,London and the South East of England,07103953,OK2027284
+2026-12-30,PETRE’S ARROWS LTD,2,3,goods vehicle,Standard International,80 Manor Waye Uxbridge UB8 2BQ,London and the South East of England,11155544,OK2072799
+2026-12-30,TOTAL SCAFFOLDING (LONDON) LIMITED,1,2,goods vehicle,Restricted,Bean 63 Beacon Drive Dartford DA2 8BE,London and the South East of England,05245949,OK2078572
+2026-12-30,EGIS PROJECTS UK LTD,7,11,goods vehicle,Standard National,117-119 Portland Street Manchester M1 6ED,Scotland,03226989,OM2093910
+2026-12-30,POWERTEC GENERATORS LTD,1,2,goods vehicle,Restricted,Craignethan Road Unit 14 Castlehill Industrial Estate Carluke Castlehill Industrial Estate ML8 5WB,Scotland,SC386387,OM2016218
+2026-12-30,JEDEN LTD,4,6,goods vehicle,Restricted,84 Fifty Pitches Road Glasgow G51 4EB,Scotland,01051098,OM0021205
+2026-12-30,ALCHEMY DRINKS WHOLESALE LTD,2,5,goods vehicle,Restricted,Hillington Park 24 Carlyle Avenue Glasgow G52 4XX,Scotland,SC682873,OM2074776
+2026-12-30,MORAN LOGISTICS LIMITED,189,191,goods vehicle,Standard National,Unit 1 Moran Logistics Ltd Logistics Way Leeds Logistics Way LS10 1TA,North East of England,05589050,OB1106526
+2026-12-30,REFURB LAPTOPS AND ACCESSORIES LIMITED,3,5,goods vehicle,Standard National,49 Stoneycroft Road Sheffield S13 9DQ,North East of England,09241878,OB2030700
+2026-12-30,BULLET LOGISTICS (SOUTH ELMSALL) LIMITED,7,9,goods vehicle,Standard International,South Elmsall 4 Wynford Drive Pontefract WF9 2TD,North East of England,11937195,OB2024965
+2026-12-30,GREENERGY FLEXIGRID LIMITED,39,41,goods vehicle,Standard International,Oak View FIRST FLOOR 5 SANDY HILL BUSINESS PARK TAMWORTH 5 SANDY HILL BUSINESS PARK B77 4DU,North East of England,07581532,OB1110821
+2026-12-30,ASHLEY & CHARLOTTE LTD,1,3,goods vehicle,Standard International,Garforth 15 Ninelands Lane Leeds LS25 2AN,North East of England,15216069,OB2078192
 2026-12-29,STREETS COACHWAYS LTD,26,28,bus/coach,Standard International,Sanders Yard Unit 1 Brynsworthy Barnstaple Brynsworthy EX31 3NP,West of England,00729639,PH0003933
 2026-12-29,TOLCHARDS LTD,18,28,goods vehicle,Standard National,Woodland Road Torquay TQ2 7AX,West of England,07027762,OH1094871
 2026-12-29,V & T HAULAGE LIMITED,4,6,goods vehicle,Standard National,19 Fontmell Court Bristol BS14 8BA,West of England,15731707,OH2075809
@@ -12,4 +24,3 @@ seen,name,vehicles_before,vehicles_now,kind,licence_type,address,region,company_
 2026-12-29,J&A MINIBUSES LIMITED,6,17,bus/coach,Standard National,31 Eldon Road Stockport SK3 9NP,North West of England,15605973,PC2072945
 2026-12-29,RST TRAVEL LTD,3,5,bus/coach,Standard International,9 Sherrington Street Manchester M12 5RW,North West of England,15191366,PC2074909
 2026-12-29,MORAN LOGISTICS LIMITED,30,60,goods vehicle,Standard National,Unit 1 Moran Logistics Ltd Logistics Way Leeds Logistics Way LS10 1TA,North West of England,05589050,OC1090449
-2026-12-29,EXPLORE TRANSPORT LIMITED,78,82,goods vehicle,Standard International,Explore Logistics Park Explore Transport Ltd Chesterfield Road Barlborough Chesterfield Chesterfield Road S43 4TZ,East of England,09403776,OF1140205
