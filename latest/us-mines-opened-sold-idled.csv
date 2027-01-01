@@ -1,26 +1,26 @@
 date,change,name,product,type,operator,controller,state,county,nearest_town,employees,mine_id,lat,lon
-2026-12-24,idled,TJ Putman Enterprises,Construction Sand and Gravel,Surface,TJ Putman Enterprises,Tyler Putman,NY,Fulton,Gloversville,0,3003697,43.058889,-74.235833
-2026-12-23,became intermittently active,Lamar Quarry,"Crushed, Broken Sandstone",Surface,"Duffield Aggregate, LLC",Luke B Duffield,AR,Johnson,Lamar,2,0302105,35.456,-93.3668
-2026-12-23,abandoned,N.A.A.M. No. 21,Coal (Bituminous),Surface,"North American Auger Mining, Inc.",D Kent Glover,KY,Daviess,"Philpot, KY",0,1519555,37.410556,-86.960833
-2026-12-23,idled,Hard Rock Plant #1,"Crushed, Broken Stone NEC",Surface,"Ondrick Portable Crushing & Paving, LLC",Theodore W Ondrick; Adam J Ondrick,MA,Hampden,Chicopee,0,1901121,42.842222,-72.351944
-2026-12-22,idled,St Pierre Inc,Construction Sand and Gravel,Surface,St Pierre Inc,Charles W St Pierre; Albert A St Pierre; Jeremy St Pierre,NH,Sullivan,Charlestown,6,2700067,43.304167,-72.392222
-2026-12-22,idled,Town of Beekmantown Gravel Pit,Construction Sand and Gravel,Surface,Beekmantown Highway Department,Town Of Beekmantown - NY,NY,Clinton,Beekmantown,0,3002310,44.750556,-73.579444
-2026-12-22,became intermittently active,Coshocton Plant,Construction Sand and Gravel,Surface,Shelly Materials Inc,CRH PLC,OH,Coshocton,Coshocton,3,3301408,40.304444,-81.9125
-2026-12-22,new mine registered,AU Dredge & Sluice Alaska,,Surface,AU Dredge & Sluice Alaska,,AK,Kenai Peninsula,Hope,,5002130,,
-2026-12-22,idled,GBI #13 - K0 243 Metso LT 120,Construction Sand and Gravel,Surface,Goodfellow Bros. LLC,Goodfellow Brothers LLC,HI,Maui,Lahaina,0,5100271,19.884167,-155.796667
-2026-12-21,new mine registered,Cascade Mountain Quarry,,Surface,"WB Materials, LLC",,AR,White,El Paso,,0302109,,
-2026-12-21,became active,Trommel Plant,"Crushed, Broken Limestone NEC",Surface,Capital Materials,Michael K Farmer; Elliott (Bud) E Farmer,MO,Camden,Linn Creek,3,2302530,38.236111,-92.628889
-2026-12-21,idled,Mosby Quarry,"Crushed, Broken Limestone NEC",Underground,"Capital Materials, LLC",,MO,Clay,Excelsior Springs,0,2302625,39.331667,-94.291667
-2026-12-21,idled,21 Mining,Construction Sand and Gravel,Surface,21 Construction Inc,Troy J Perry,MT,Roosevelt,Culbertson,3,2402722,48.103056,-104.384444
-2026-12-21,became active,Gold Rock,Gold Ore,Surface,GRP Gold Rock LLC,Mining Americas Inc,NV,White Pine,Eureka,50,2602090,39.178611,-115.660833
-2026-12-21,became active,Thacker Pass,Lithium Minerals,Surface,Lithium Nevada Corp.,Lithium Americas Corp,NV,Humboldt,Orovada,32,2602762,41.6825,-117.951389
-2026-12-21,idled,Plant # 2,Construction Sand and Gravel,Surface,Fuzzy Brothers LLC,Benjamin Northcott; Daniel Northcott,NH,Hillsborough,Bennington,2,2700490,43.005833,-71.901667
-2026-12-21,became active,Bath,Construction Sand and Gravel,Surface,Heidelberg Materials Northeast-NY LLC,Heidelberg Materials AG,NY,Steuben,Bath,2,3000974,42.352778,-77.330833
-2026-12-21,new mine registered,Sands Creek,,,Coyago Stone Supply LLC,,NY,Delaware,Hancock,,3004205,,
-2026-12-21,idled,Gunnison Valley Mine,Dimension Limestone,Surface,Mountain Valley Stone Inc,Robert J Hicken; Paul R Ballif,UT,Sanpete,Gunnison,2,4202260,39.184444,-111.766944
-2026-12-21,new mine registered,Golddigger,,,William Hand,,AK,Kenai Peninsula,Hope,,5002129,,
-2026-12-21,new mine registered,Red Dog Mine Expansion,,,Teck Alaska Inc.,,AK,Northwest Arctic,Kotzebue,,5002131,,
-2026-12-20,idled,Fawcett Pit,Construction Sand and Gravel,Surface,Sidney Red-E-Mix Inc,Gail Peterson,MT,Richland,Sidney,8,2401130,47.710556,-104.144444
-2026-12-20,idled,Portable Crusher,Construction Sand and Gravel,Surface,Sidney Red-E-Mix,Gail Peterson,MT,Richland,Sidney,3,2402621,47.682222,-104.158333
-2026-12-19,became intermittently active,Plant 4,"Sand, Industrial NEC",Surface,Onyx Crushing AZ LLC,Terry Lynn Clark Schoonover; Kevin George Schoonover,AZ,Cochise,Bowie,5,0203522,32.757778,-114.040833
-2026-12-18,idled,Quarry No 1-Woodbury,"Crushed, Broken Traprock",Surface,O & G Industries Inc,O & G Industries Inc,CT,Litchfield,Woodbury,0,0600017,41.539167,-73.194444
+2026-12-30,new mine registered,FSC Pit,,,IGT Sand and Gravel LLC,,ID,Payette,Fruitland,,1002407,,
+2026-12-30,abandoned,Mountainside Wash Plant,Coal (Bituminous),Facility,Mountainside Coal Company Inc,Damian Caldwell,KY,Knox,Barbourville,0,1519324,36.730833,-83.938889
+2026-12-30,idled,Daigle Quarry,Common Shale,Surface,Ed Pelletier & Sons Co,Philip Sirois,ME,Aroostook,Crosslake,5,1701203,47.185833,-68.438611
+2026-12-30,idled,Frenchville Quarry,Common Shale,Surface,Ed Pelletier & Sons Co,Philip Sirois,ME,Aroostook,Frenchville,5,1701204,47.284722,-68.362222
+2026-12-30,new mine registered,Astec Cone Crusher,,Surface,C.H. Stevenson Inc.,,ME,Kennebec,Augusta,,1701215,,
+2026-12-30,became active,Nueces River Sand & Gravel,Construction Sand and Gravel,Surface,Torres Ready-Mix Inc,Jose M Torres,TX,Zavala,Dilley,5,4103713,29.672222,-99.751389
+2026-12-30,became intermittently active,Bader Pit,"Crushed, Broken Limestone NEC",Surface,"South Texas Aggregates, Inc.",William Clay Coleman,TX,Kinney,Bracketville,4,4104065,29.323611,-100.468611
+2026-12-30,became active,Brazil Pit,"Crushed, Broken Stone NEC",Surface,Far South Mining LLC,Zachary Tausch; Vernon Tausch,TX,Atascosa,Campbellton,4,4104961,28.858333,-98.152778
+2026-12-30,became active,Poteet Plant,Ground Silica,Surface,Carousel Energy Services,Carl L Mitchell,TX,Atascosa,Poteet,4,4105415,29.115278,-98.593333
+2026-12-30,became active,"North American Silica Sand, LLC","Sand, Industrial NEC",Facility,"North American Silica Sand, LLC",Ignacio Martinez,TX,Atascosa,Poteet,8,4105470,29.201111,-98.537778
+2026-12-30,became active,FM 1357 East Pit,"Crushed, Broken Limestone NEC",Surface,"Hoelscher Crushed Stone, LLC",Austin Hoelscher; Carl Hoelscher,TX,Reagan,Big Lake,4,4105587,31.594722,-101.48
+2026-12-30,became active,SAN Manuel Pit,Construction Sand and Gravel,Surface,"Terra Firma Materials, L.L.C.",Oscar Cuellar; Nancy Cuellar Davenport,TX,Hidalgo,Edinburg,7,4105771,26.551944,-98.183056
+2026-12-30,became active,Needmore Rock Quarry,Construction Sand and Gravel,Surface,Far South Mining LLC,Zachary Tausch; Vernon Tausch,TX,Hays,Wimberly,3,4105785,29.942222,-98.017778
+2026-12-30,became active,Seguin Pit,Construction Sand and Gravel,Surface,3W Materials LLC,Wesley Wienecke; Wyatt Wienecke; Laurie Wienecke,TX,Guadalupe,Seguin,5,4105807,29.541389,-97.806389
+2026-12-30,idled,Bridgman Quarry,"Crushed, Broken Stone NEC",Surface,"Adams Gravel, Inc.",Buck Adams,VT,Windham,Vernon,0,4300822,42.778333,-72.523056
+2026-12-30,idled,Sandvik QH332,"Crushed, Broken Stone NEC",Surface,Belden Construction LLC,Justin Belden; Kent Belden,VT,Rutland,Rutland,0,4300842,43.599167,-73.170833
+2026-12-30,idled,Sandvik QJ241,"Crushed, Broken Stone NEC",Surface,Belden Construction LLC,Justin Belden; Kent Belden,VT,Rutland,Rutland,0,4300843,43.599167,-73.170833
+2026-12-30,idled,Fold & Go Screen,Construction Sand and Gravel,Surface,Mobile Concrete Inc,Arthur D Boatright II,WY,Natrona,Mills,2,4801644,42.847778,-106.375556
+2026-12-29,idled,Log Creek Surface,Coal (Bituminous),Surface,"Loudermilk Contracting, Inc.",John Daniel Loudermilk; Joseph Henry Loudermilk,IN,Pike,Spurgeon,0,1202410,38.289444,-87.253333
+2026-12-29,idled,NO. 2,Coal (Bituminous),Surface,Coal Branch Coal LLC,Jerry Keith McPeek Jr,KY,Letcher,Jenkins,3,1519870,37.152222,-82.682222
+2026-12-29,idled,High Peaks Sand & Gravel,Construction Sand and Gravel,Surface,High Peaks Sand and Gravel,Robert Zaloski,NY,Warren,North Creek,0,3003505,43.731667,-73.965
+2026-12-29,new mine registered,The Pines @ Elkhorn Ridge Multi-fam 1a&b,,,Site Development & Construction inc,,SD,Lawrence,Spearfish,,3901699,,
+2026-12-29,new mine registered,Next Gen Lines,,,Next Gen Line Solutions LLC,,TN,Hamilton,Hixson ,,4003667,,
+2026-12-29,idled,Crusher #7,Construction Sand and Gravel,Surface,"JTL Group,Inc.",Knife River Corporation,WY,Natrona,Casper,2,4801598,42.866389,-106.313056
+2026-12-28,abandoned,Lopke KY portable 7300,"Crushed, Broken Limestone NEC",Surface,"Lopke Quarries, Inc.",,KY,Allen,Scottsville,0,1519254,36.221944,-86.221944
